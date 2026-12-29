@@ -1,4 +1,4 @@
-# Hi, I'm Bhavinkumar Parmar 👋
+# Hi, I'm Bhavin Parmar 👋
 
 ### AI Solutions Engineer | Agentic AI | Multi-Agent Systems | Generative AI | RAG | LLM Engineering
 
