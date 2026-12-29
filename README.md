@@ -2,7 +2,7 @@
 
 ### AI Solutions Engineer | Agentic AI | Multi-Agent Systems | Generative AI | RAG | LLM Engineering
 
-AI Solutions Engineer with **8+ years of experience in software engineering, artificial intelligence, and enterprise application development**.
+AI Solutions Engineer with **7+ years of experience in software engineering, artificial intelligence, and enterprise application development**.
 
 I specialize in designing and developing intelligent, scalable AI solutions by combining modern Generative AI architectures with strong software engineering principles.
 
