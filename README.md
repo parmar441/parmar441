@@ -1,29 +1,95 @@
-## Hey, I’m Bhavinkumar Parmar
+# Hi, I'm Bhavinkumar Parmar 👋
 
-#### I am a Full Stack Software Developer with 6.5 years of experience in systems analysis, development, and implementation of various applications, including web and client/server application development. I am proficient in Microsoft .NET Framework, C#.NET, and ASP.NET, Java, React, React Native and have expertise in Agile Scrum and Waterfall methodology.
+### AI Solutions Engineer | Agentic AI | Multi-Agent Systems | Generative AI | RAG | LLM Engineering
 
+AI Solutions Engineer with **8+ years of experience in software engineering, artificial intelligence, and enterprise application development**.
 
-## Skills
+I specialize in designing and developing intelligent, scalable AI solutions by combining modern Generative AI architectures with strong software engineering principles.
 
-### Languages
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)   ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)   ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+My work and technical interests span **Agentic AI, Multi-Agent Systems, Retrieval-Augmented Generation (RAG), LLM Integration, AI Evaluation, and Enterprise AI Architecture**, with applications in healthcare and other business domains.
 
-### ML/DL
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)  ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)  ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
+I am passionate about transforming complex business challenges into practical, reliable, and scalable AI-powered solutions.
 
-### Database
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)  ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)  ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)   ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)   ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+---
 
-### Tools and Technologies
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)   ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)  ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
+## 🚀 Core Expertise
 
-### IDEs
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)  ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)   ![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white)    ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)    ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+- **Agentic AI & Multi-Agent Systems:** LangGraph, agent orchestration, tool calling, workflow automation.
+- **Generative AI & LLM Engineering:** LLM integration, prompt engineering, structured outputs, context management.
+- **Retrieval-Augmented Generation:** RAG pipelines, vector search, hybrid retrieval, BM25, reranking.
+- **AI Evaluation & Reliability:** RAG evaluation, faithfulness, correctness, guardrails, observability.
+- **Enterprise AI Engineering:** AI application architecture, backend integration, scalable APIs, intelligent automation.
+- **Healthcare AI:** AI-powered healthcare applications, data-driven systems, research-oriented solutions.
 
-### Cloud:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)    ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)    ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+## 🛠️ Technical Skills
 
-### Connect with me:
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parmarbhavinnet-dotnet/)
+**Programming & Software Engineering**
+- Python, C#, SQL, JavaScript
+- .NET, ASP.NET Core, REST APIs
+- React, React Native
 
+**Artificial Intelligence**
+- Generative AI, Agentic AI, Multi-Agent Systems
+- LangGraph, LLM Integration, RAG
+- Prompt Engineering, Tool Calling
 
+**Retrieval & Knowledge Systems**
+- Vector Databases
+- Semantic Search, Hybrid Search
+- BM25, Reranking
+
+**AI Evaluation & Observability**
+- RAGAS
+- Langfuse
+- OpenTelemetry
+- AI Guardrails and Evaluation Frameworks
+
+**Cloud & Infrastructure**
+- AWS
+- Docker
+- CI/CD
+
+**Databases**
+- SQL Server
+- PostgreSQL
+- Firestore
+
+---
+
+## 🔬 Featured Projects
+
+### AgentEval — AI Agent Evaluation Framework
+*Independent project — in development*
+
+Exploring systematic evaluation of AI agents and multi-step AI workflows.
+
+Focus areas:
+- Agent task completion and response correctness.
+- Tool-calling accuracy and execution reliability.
+- RAG retrieval and response quality.
+- Evaluation datasets and reproducible experiments.
+
+### Machine Learning Projects
+
+- [Insurance Fraud Detection](https://github.com/parmar441/Insurance-Fraud-Detection)
+- [Income Prediction](https://github.com/parmar441/IncomePrediction)
+- [Wafer Fault Detection](https://github.com/parmar441/WaferFaultDetection)
+
+---
+
+## 🎯 Current Technical Interests
+
+- Enterprise Agentic AI architectures.
+- Multi-agent orchestration and intelligent automation.
+- Advanced RAG and enterprise knowledge systems.
+- AI agent evaluation, observability, and reliability.
+- Scalable and secure Generative AI applications.
+
+---
+
+## 🤝 Let's Connect
+
+- **LinkedIn:** [Bhavinkumar Parmar](https://www.linkedin.com/in/bhavinparmar441/)
+- **GitHub:** [parmar441](https://github.com/parmar441)
+
+*Engineering intelligent solutions through the intersection of Software Engineering, Artificial Intelligence, and real-world business applications.*
